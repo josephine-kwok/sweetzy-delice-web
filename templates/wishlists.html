@@ -1,0 +1,137 @@
+<!-- list wishlist (bisa pake card yang sama dengan product), remove wishlist -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+
+    <title>Wishlists</title>
+</head>
+
+<body>
+    <div class="flex flex-col min-h-screen">
+        <!-- navbar -->
+        <nav class="  bg-[#FFF7ED] sticky top-0 h-24 z-20">
+            <div class="flex justify-center items-center h-full gap-10 relative overflow-hidden">
+                <img src="shopzy.png" class="h-15" />
+
+                <form class="w-full max-w-md">
+                    <label for="search" class="block mb-2.5 text-sm font-medium text-heading sr-only ">Search</label>
+                    <div class="relative">
+                        <div class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none">
+                            <svg class="w-4 h-4 text-body" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                                width="24" height="24" fill="none" viewBox="0 0 24 24">
+                                <path stroke="currentColor" stroke-linecap="round" stroke-width="2"
+                                    d="m21 21-3.5-3.5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z" />
+                            </svg>
+                        </div>
+                        <input type="search" id="search"
+                            class="block w-full p-3 ps-9 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded focus:ring-brand focus:border-brand shadow-xs placeholder:text-body"
+                            placeholder="Search" required />
+                        <button type="button"
+                            class="absolute end-1.5 bottom-1.5 text-black bg-pink-200 hover:bg-brand-strong box-border border border-transparent focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded text-xs px-3 py-1.5 focus:outline-none">Search</button>
+                    </div>
+                </form>
+                <h2 class="text-bold">Wishlist cart icon</h2>
+
+            </div>
+        </nav>
+
+
+        <main>
+            <!-- product card -->
+            <section class="bg-yellow-200 min-h-screen px-60 py-8">
+                <div class="bg-gray-200 h-16 flex justify-center items-center">
+                    <h1 class="font-bold text-xl">Wishlists</h1>
+                </div>
+
+                <div class="flex flex-col gap-5">
+                    <div class="bg-green-200 grid grid-cols-5 gap-8">
+                        <!-- card 1-->
+                        <div
+                            class=" bg-red-200 w-full h-[350px] flex flex-col items-center rounded overflow-hidden border border-[#9A3412]">
+                            <img src="https://down-id.img.susercontent.com/file/sg-11134201-22100-97516wr4s6iv56"
+                                class="h-48 w-full object-cover" />
+                            <div class="p-4">
+                                <h2 class="font-bold">Running Shoes</h2>
+                                <p class="text-gray-500 text-sm mt-2"> Comfortable everyday shoes</p>
+                                <p class="font-bold mt-3">$59.00</p>
+                                <p class="font-bold mt-3">Remove Wishlist icon</p>
+                            </div>
+                        </div>
+
+                        <!-- card 2 -->
+                        <div class="bg-red-200 w-full h-full flex flex-col items-center">
+                            <img src="https://m.media-amazon.com/images/I/71UcYx7HUtL._AC_UY1000_.jpg"
+                                class="h-48 w-full" />
+                            <h1 class="font-bold">test</h1>
+                        </div>
+
+                        <div class="w-64 bg-red-200 w-full">
+                            <h1 class="font-bold">test</h1>
+                        </div>
+
+                        <div class="w-64 bg-red-200 w-full">
+                            <h1 class="font-bold">test</h1>
+                        </div>
+
+                        <div class="w-64 bg-red-200 w-full">
+                            <h1 class="font-bold">test</h1>
+                        </div>
+
+                        <div class="w-64 bg-red-200 w-full">
+                            <h1 class="font-bold">test</h1>
+                        </div>
+
+                        <div class="w-64 bg-red-200 w-full">
+                            <h1 class="font-bold">test</h1>
+                        </div>
+
+                        <div class=" bg-red-200 w-full h-[350px] flex flex-col items-center rounded overflow-hidden border border-[#9A3412]">
+                            <img src="https://down-id.img.susercontent.com/file/sg-11134201-22100-97516wr4s6iv56"
+                                class="h-48 w-full object-cover" />
+                            <div class="p-4">
+                                <h2 class="font-bold">Running Shoes</h2>
+                                <p class="text-gray-500 text-sm mt-2"> Comfortable everyday shoes</p>
+                                <p class="font-bold mt-3">$59.00</p>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+
+        <footer class="bg-[#FFF7ED]">
+            <div class="grid grid-cols-3 justify-items-center h-40">
+                <section class="flex flex-col gap-1 mt-4">
+                    <h3 class="font-bold">About Shopzy</h3>
+                    <p>About Us</p>
+                </section>
+
+                <section class="flex flex-col gap-1 mt-4">
+                    <h3 class="font-bold">Shopping</h3>
+                    <p>Shipping Information</p>
+                    <p>Returns & Refunds</p>
+                </section>
+
+                <section class="flex flex-col gap-1 mt-4">
+                    <h3 class="font-bold">Follow Us</h3>
+                    <p>Instagram</p>
+                    <p>Facebook</p>
+                </section>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

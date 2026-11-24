@@ -1,0 +1,6 @@
+color palette
+#F97316 -> primary (oren pekat)
+#FFF7ED -> background (cream)
+#FFFFFF -> card (white)
+#9A3412 -> text (coklat tua)
+#FED7AA -> accent (oren muda)

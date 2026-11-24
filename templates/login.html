@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Login</title>
+</head>
+
+<body>
+    <div class="flex flex-col min-h-screen">
+        <header>
+            <div class="flex flex-row justify-around h-20">
+                <div class="flex flex-row items-center gap-3">
+                    <img src="shopzy.png" class="h-15" />
+                    <h2 class="font-bold text-2xl">Log In</h2>
+                </div>
+
+                <div class="flex flex-row items-center">
+                    <h2 class="font-bold text-s">Need Help?</h2>
+                </div>
+            </div>
+
+        </header>
+
+        <main class="flex-1 flex">
+            <div class="flex flex-row flex-1 min-h-[65vh] justify-center items-center gap-40">
+                <div>
+                    <img src="shopzy.png" class="h-35 w-auto" alt="shopzy logo" />
+                </div>
+
+                <div>
+                    <form class="bg-white shadow-md rounded-lg px-8 pt-6 pb-8 w-full h-[60vh] max-w-md flex flex-col gap-5">
+                        <div class="flex flex-col justify-center h-[8vh] mb-4">
+                            <h2 class="text-xl">Log In</h2>
+                        </div>
+
+                        <div class="flex flex-col gap-8">
+                            <input
+                                class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
+                                id="email" type="text" placeholder="Email">
+
+                            <input
+                                class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 mb-3 leading-tight focus:outline-none focus:shadow-outline"
+                                id="password" type="password" placeholder="Password">
+                        </div>
+
+                        <div class="flex items-center justify-between mt-4">
+                            <button
+                                class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline w-full"
+                                type="button">Sign In
+                            </button>
+                        </div>
+
+                        <div class="flex items-center my-2">
+                            <div class="flex-grow border-t border-[#89573A]"></div>
+                            <span class="mx-4 flex-shrink text-m font-medium text-[#89573A]">OR</span>
+                            <div class="flex-grow border-t border-[#89573A]"></div>
+                        </div>
+
+                        <div class="flex flex-row gap-3">
+                            <button class="border-1 w-1/2 h-10 hover:bg-yellow-400">Google</button>
+                            <button class="border-1 w-1/2 h-10 hover:bg-yellow-400">Facebook</button>
+                        </div>
+                        
+                        <div class="mt-5">
+                            <h3 class="text-center text-xs">By logging in, you agree to Shopzy's Terms of Service & Privacy Policy</h3>
+                        </div>
+
+                        <div class="mt-5">
+                            <h3 class="text-center text-xs">New to Shopzy? Register here</h3>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="grid grid-cols-3 bg-yellow-400 justify-items-center h-40">
+                <section class="flex flex-col gap-1 mt-4">
+                    <h3 class="font-bold">About Shopzy</h3>
+                    <p>About Us</p>
+                </section>
+
+                <section class="flex flex-col gap-1 mt-4">
+                    <h3 class="font-bold">Shopping</h3>
+                    <p>Shipping Information</p>
+                    <p>Returns & Refunds</p>
+                </section>
+
+                <section class="flex flex-col gap-1 mt-4">
+                    <h3 class="font-bold">Follow Us</h3>
+                    <p>Instagram</p>
+                    <p>Facebook</p>
+                </section>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
