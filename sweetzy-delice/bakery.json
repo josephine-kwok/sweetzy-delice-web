@@ -1,0 +1,369 @@
+{
+    "bakery": [
+        {
+            "name": "Chocolate Cake",
+            "slug": "chocolate-cake-dessert",
+            "description": "A rich and moist chocolate cake layered with smooth chocolate fudge frosting. Perfect for chocolate lovers and special celebrations.", 
+            "excerpt": "Rich, moist chocolate cake with creamy fudge frosting.",
+            "price": "85000",
+            "tags": ["chocolate", "bestseller"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2013/04/triple-chocolate-cake-3.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2013/04/triple-chocolate-cake-3.jpg",
+                "https://sallysbakingaddiction.com/wp-content/uploads/2013/04/triple-chocolate-cake-4.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Triple Chocolate Cheesecake",
+            "slug": "triple-chocolate-cheesecake-dessert",
+            "description": "Made with premium cream cheese, melted chocolate, and fresh cream for an irresistibly smooth and velvety texture. Finished with a crunchy chocolate graham cracker crust, offering the perfect balance of sweetness and rich chocolate flavor.", 
+            "excerpt": "A rich and creamy chocolate cheesecake with a velvety bittersweet filling and a buttery chocolate crumb crust.",
+            "price": "65000",
+            "tags": ["chocolate", "cheesecake", "creamcheese"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2026/10/chocolate-cheesecake.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2026/10/chocolate-cheesecake.jpg",
+                "https://sallysbakingaddiction.com/wp-content/uploads/2026/10/triple-chocolate-cheesecake-2.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Pumpkin Cake",
+            "slug": "pumpkin-cake-dessert",
+            "description": "Made with real pumpkin puree and a generous blend of aromatic spices, this cake delivers a soft, moist, and flavorful bite in every slice. Finished with rich and tangy cream cheese frosting, it is the perfect treat for autumn lovers.", 
+            "excerpt": "Soft and moist pumpkin cake filled with warm spices and topped with smooth cream cheese frosting.",
+            "price": "65000",
+            "tags": ["pumpkin", "spicedcake", "creamcheese"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2017/10/pumpkin-three-layer-cake.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2017/10/pumpkin-three-layer-cake.jpg",
+                "https://sallysbakingaddiction.com/wp-content/uploads/2017/10/pumpkin-three-layer-cake-2.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Pumpkin Pie Bars",
+            "slug": "pumpkin-pie-bars-dessert",
+            "description": "Made with smooth pumpkin filling, warm aromatic spices, heavy cream, and eggs for a rich, custardy texture. Finished with a crunchy graham cracker and pecan crust, this pie delivers all the comforting flavors of classic pumpkin pie.", 
+            "excerpt": "A creamy pumpkin pie filled with warm spices and nestled in a buttery graham cracker and pecan crust.",
+            "price": "45000",
+            "tags": ["pumpkinpie", "pecan", "spiceddessert"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2017/10/easy-pumpkin-pie-bars.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2017/10/easy-pumpkin-pie-bars.jpg",
+                "https://sallysbakingaddiction.com/wp-content/uploads/2017/10/easy-pumpkin-pie-bars-3.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Burnt Sugar Caramel Cake",
+            "slug": "burnt-sugar-caramel-cake-dessert",
+            "description": "Made with homemade burnt sugar syrup, this cake delivers a deep caramelized flavor with a soft and buttery texture. Layered with salted caramel filling and finished with creamy buttercream frosting and a caramel drizzle, it is an irresistible treat for caramel lovers.", 
+            "excerpt": "A soft, buttery caramel cake layered with salted caramel and topped with rich caramel buttercream frosting.",
+            "price": "75000",
+            "tags": ["caramel", "buttercream", "saltedcaramel"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2019/09/homemade-burnt-sugar-caramel-cake.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2019/09/homemade-burnt-sugar-caramel-cake.jpg",
+                "https://sallysbakingaddiction.com/wp-content/uploads/2019/09/burnt-sugar-layer-cake.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Maple Oat Pecan Scones",
+            "slug": "maple-oat-pecan-scones-dessert",
+            "description": "Made with cold butter, hearty rolled oats, pure maple syrup, and toasted pecans, these scones offer a tender texture with a delicious nutty flavor. Finished with a sweet maple glaze, they are the perfect treat for breakfast or an afternoon snack.", 
+            "excerpt": "Buttery and flaky maple oat scones packed with toasted pecans and finished with a sweet maple glaze.",
+            "price": "28000",
+            "tags": ["scones", "maple", "pecan"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2026/09/maple-oat-scones.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2026/09/maple-oat-scones.jpg",
+                "https://sallysbakingaddiction.com/wp-content/uploads/2026/09/maple-oat-scones-2.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Smith Island Cake",
+            "slug": "smith-island-cake-dessert",
+            "description": "Made with multiple ultra-thin layers of soft, buttery yellow cake, each generously coated with smooth and rich chocolate fudge icing. Every bite delivers the perfect combination of moist cake and decadent chocolate, with optional colorful sprinkles for an extra touch.", 
+            "excerpt": "An exceptionally moist Smith Island cake featuring thin layers of yellow sponge cake covered in rich chocolate fudge icing.",
+            "price": "55000",
+            "tags": ["smithislandcake", "chocolatefudge", "layeredcake"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2018/07/smith-island-layer-cake.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2018/07/smith-island-layer-cake.jpg",
+                "https://sallysbakingaddiction.com/wp-content/uploads/2018/07/9-layer-smith-island-cake-2.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Crepes",
+            "slug": "crepes-dessert",
+            "description": "Made with a simple batter and cooked into thin, delicate layers with lightly crisp, buttery edges. These versatile French crepes can be filled with fresh berries, whipped cream, chocolate, or savory ingredients for a delicious treat any time of day.", 
+            "excerpt": "Delicate French-style crepes with buttery crisp edges, perfect for pairing with sweet or savory fillings.",
+            "price": "25000",
+            "tags": ["crepes", "frenchdessert", "buttery"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2026/07/recipe-homemade-crepes.jpg",
+            "images": ["https://sallysbakingaddiction.com/wp-content/uploads/2026/07/recipe-homemade-crepes.jpg"],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Greek Yogurt Zucchini Bread",
+            "slug": "greek-yogurt-zucchini-bread-dessert",
+            "description": "Made with fresh zucchini, Greek yogurt, avocado oil, and honey for a wonderfully moist texture and naturally sweet flavor. Infused with cinnamon, vanilla, and orange zest, this wholesome cake can be customized with nuts, berries, or chocolate chips.", 
+            "excerpt": "Moist zucchini bread naturally sweetened with honey and infused with cinnamon, vanilla, and fresh orange zest.",
+            "price": "35000",
+            "tags": ["zucchini", "honey", "wholesome"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2016/04/healthy-greek-yogurt-zucchini-bread.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2016/04/healthy-greek-yogurt-zucchini-bread.jpg",
+                "https://sallysbakingaddiction.com/wp-content/uploads/2016/04/greek-yogurt-zucchini-bread-3.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Blueberry Crumble Pie",
+            "slug": "blueberry-crumble-pie-dessert",
+            "description": "Made with a buttery pie crust filled with sweet, juicy blueberries cooked into a thick, jammy filling that holds its shape beautifully when sliced. Finished with a golden crumble topping, this pie is perfect for sharing and tastes delicious served warm with vanilla ice cream.", 
+            "excerpt": "A buttery blueberry pie with thick, jammy filling and a golden crumble topping.",
+            "price": "45000",
+            "tags": ["blueberrypie", "crumble", "fruitdessert"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2017/07/blueberry-crumble-pie-recipe-2.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2017/07/blueberry-crumble-pie-recipe-2.jpg",
+                "https://sallysbakingaddiction.com/wp-content/uploads/2017/07/blueberry-crumble-pie-slice.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Strawberry Rhubarb Pie",
+            "slug": "strawberry-rhubarb-pie-dessert",
+            "description": "Made with fresh strawberries and rhubarb for a perfectly balanced sweet-tart flavor in every bite. Wrapped in a flaky, buttery homemade pie crust, this pie is a delightful spring and summer dessert that can be prepared ahead of time.", 
+            "excerpt": "A flaky, buttery pie filled with sweet strawberries and tangy rhubarb in a thick, jammy filling.",
+            "price": "40000",
+            "tags": ["strawberry", "rhubarb", "fruitpie"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2016/05/strawberry-rhubarb-pie-lattice-pie-crust-2.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2016/05/strawberry-rhubarb-pie-lattice-pie-crust-2.jpg",
+                "https://sallysbakingaddiction.com/wp-content/uploads/2016/05/strawberry-rhubarb-pie-slice.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Strawberry Cake Roll",
+            "slug": "strawberry-cake-roll-dessert",
+            "description": "Made with whipped eggs for a soft, airy sponge and freeze-dried strawberries for a naturally vibrant strawberry flavor without extra moisture. Carefully rolled while warm to create a smooth, crack-free spiral, this cake is a refreshing and delightful dessert for spring and summer gatherings.", 
+            "excerpt": "A light and fluffy strawberry sponge cake rolled into a beautiful spiral with bold, natural strawberry flavor.",
+            "price": "45000",
+            "tags": ["strawberry", "spongecake", "rolledcake"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2017/05/strawberry-cake-roll-recipe.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2017/05/strawberry-cake-roll-recipe.jpg",
+                "https://sallysbakingaddiction.com/wp-content/uploads/2026/05/strawberry-sponge-cake-roll.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Frosted Strawberry Cookies",
+            "slug": "frosted-strawberry-cookies-dessert",
+            "description": "Made with cream cheese for a tender, melt-in-your-mouth texture and freeze-dried strawberries for a naturally sweet, fruity flavor without artificial coloring or flavoring. Each cookie combines ground strawberry powder and whole strawberry pieces for a chewy bite, creamy richness, and vibrant strawberry goodness.", 
+            "excerpt": "Soft and chewy strawberry cream cheese cookies bursting with real strawberry flavor and colorful freeze-dried strawberry pieces.",
+            "price": "35000",
+            "tags": ["strawberry", "creamcheese", "cookies"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2026/04/frosted-strawberry-cookies.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2026/04/frosted-strawberry-cookies.jpg",
+                "https://sallysbakingaddiction.com/wp-content/uploads/2026/04/frosted-strawberry-cookies-3.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Banana Cake",
+            "slug": "banana-cake-dessert",
+            "description": "Made with ripe bananas, butter, and brown sugar for an incredibly moist, soft, and buttery cake with a rich banana flavor. Finished with smooth cream cheese frosting that adds the perfect balance of sweetness and tanginess to every bite.", 
+            "excerpt": "An ultra-moist banana cake packed with rich banana flavor and topped with sweet and tangy cream cheese frosting.",
+            "price": "45000",
+            "tags": ["banana", "creamcheese", "moistcake"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2016/08/banana-cake.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2016/08/banana-cake.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Cheesecake",
+            "slug": "cheesecake-dessert",
+            "description": "Made with smooth cream cheese for a rich, creamy filling with a delicate tanginess in every bite. Baked on a buttery graham cracker crust, this timeless cheesecake is a simple yet irresistible dessert for any occasion.", 
+            "excerpt": "A classic creamy cheesecake with a buttery graham cracker crust and a perfectly balanced tangy flavor.",
+            "price": "40000",
+            "tags": ["cheesecake", "classicdessert", "grahamcracker"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2022/10/classic-cheesecake-recipe-2.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2022/10/classic-cheesecake-recipe-2.jpg",
+                "https://sallysbakingaddiction.com/wp-content/uploads/2022/10/classic-cheesecake-recipe.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Meringue Roulade",
+            "slug": "merigue-roulade-dessert",
+            "description": "Made with fluffy whipped meringue, this elegant dessert features a delicate crispy outside and a soft, marshmallowy interior. Naturally gluten-free and easy to customize with fresh fruits, whipped cream, or your favorite fillings, it is perfect for special occasions.", 
+            "excerpt": "A light and airy meringue roulade with a delicately crisp exterior and a soft, marshmallow-like center.",
+            "price": "38000",
+            "tags": ["meringue", "glutenfree", "roulade"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2026/03/meringue-roulade-2.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2026/03/meringue-roulade-2.jpg",
+                "https://sallysbakingaddiction.com/wp-content/uploads/2026/03/gluten-free-meringue-roulade.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Lemon Blueberry Cookies",
+            "slug": "lemon-blueberry-cookies-dessert",
+            "description": "Made with butter, sugar, and a touch of cornstarch for a thick, soft, and tender texture, these cookies feature fresh lemon zest and juice for a bright citrus flavor. Finished with creamy blueberry frosting made from freeze-dried blueberries, they offer a beautiful lavender color and a delightful balance of sweet and tangy flavors.", 
+            "excerpt": "Thick and soft lemon cookies bursting with fresh citrus flavor and topped with naturally colored blueberry frosting.",
+            "price": "32000",
+            "tags": ["lemon", "blueberry", "softcookies"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2026/03/lemon-blueberry-cookies.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2026/03/lemon-blueberry-cookies.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Hummingbird Cake",
+            "slug": "hummingbird-cake-dessert",
+            "description": "Made with crushed pineapple and mashed bananas for a naturally sweet, soft, and moist texture, complemented by warm cinnamon and allspice. Finished with smooth and tangy cream cheese frosting, this fruit-filled cake offers a delicious balance of tropical sweetness and cozy spice flavors.", 
+            "excerpt": "An incredibly moist tropical cake made with sweet pineapple, ripe bananas, warm spices, and tangy cream cheese frosting.",
+            "price": "45000",
+            "tags": ["pineapple", "banana", "creamcheese"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2017/04/hummingbird-layer-cake-2.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2017/04/hummingbird-layer-cake-2.jpg",
+                "https://sallysbakingaddiction.com/wp-content/uploads/2026/03/hummingbird-layer-cake-cream-cheese-frosting-recipe.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Lemon Pistachio Loaf",
+            "slug": "lemon-pistachio-loaf-dessert",
+            "description": "Made with finely ground pistachios for a delicate nutty flavor and a beautiful yellow-green color in every slice, complemented by bright, refreshing lemon. With its soft, tender texture and uplifting citrus aroma, this loaf cake brings a taste of spring to every bite.", 
+            "excerpt": "A moist and tender lemon pistachio loaf cake bursting with rich nutty flavors.",
+            "price": "45000",
+            "tags": ["lemon", "pistachio", "loafcake"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2026/02/lemon-pistachio-loaf-cake-2.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2026/02/lemon-pistachio-loaf-cake-2.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Nutella Swirl Pound Cake",
+            "slug": "nutella-swirl-pound-cake-dessert",
+            "description": "Made with a classic butter-based pound cake batter, this cake delivers a dense, soft, and tender texture with a rich buttery flavor. Swirled with smooth Nutella throughout, every slice offers a delicious combination of chocolate and roasted hazelnut sweetness.", 
+            "excerpt": "A rich and buttery pound cake swirled with generous ribbons of creamy Nutella chocolate hazelnut spread.",
+            "price": "55000",
+            "tags": ["poundcake", "nutella", "chocolatehazelnut"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2013/03/nutella-pound-cake.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2013/03/nutella-pound-cake.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Chocolate Peppermint Madeleines",
+            "slug": "chocolate-peppermint-madeleines-dessert",
+            "description": "Made with a light, tender, cake-like texture and rich chocolate flavor that is perfectly balanced without being overly sweet. Inspired by peppermint hot cocoa, this delightful treat combines comforting chocolate notes with a refreshing minty finish.", 
+            "excerpt": "A soft and fluffy chocolate treat with rich cocoa flavor and a refreshing hint of peppermint.",
+            "price": "35000",
+            "tags": ["chocolate", "peppermint", "softbaked"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2025/12/chocolate-peppermint-madeleines-candy-cane-garnish.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2025/12/chocolate-peppermint-madeleines-candy-cane-garnish.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Gingerbread Cinnamon Rolls",
+            "slug": "gingerbread-cinnamon-rolls-dessert",
+            "description": "Made with extra-soft, rich dough infused with molasses and warm spices, these cinnamon rolls feature a gooey brown sugar filling inspired by classic gingerbread cookies. Finished with smooth cinnamon cream cheese frosting that melts into every swirl, creating a perfectly sweet and spiced treat.", 
+            "excerpt": "Soft and gooey gingerbread cinnamon rolls filled with warm holiday spices and topped with creamy cinnamon cream cheese frosting.",
+            "price": "35000",
+            "tags": ["gingerbread", "cinnamonrolls", "creamcheese"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2025/12/gingerbread-cinnamon-rolls.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2025/12/gingerbread-cinnamon-rolls.jpg",
+                "https://sallysbakingaddiction.com/wp-content/uploads/2025/12/gingerbread-cinnamon-rolls-2.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Apple Crumb Cake",
+            "slug": "apple-crumb-cake-dessert",
+            "description": "Made with fresh apples and warm cinnamon for a moist, tender, and buttery cake packed with cozy flavors. Generously topped with a crunchy crumb layer and finished with sweet maple icing, this cake is a comforting treat for any occasion.", 
+            "excerpt": "An ultra-soft and buttery apple crumb cake filled with warm cinnamon apples, topped with crunchy crumbs and sweet maple icing.",
+            "price": "45000",
+            "tags": ["apple", "cinnamon", "crumbcake"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2017/10/homemade-apple-crumb-cake-3.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2017/10/homemade-apple-crumb-cake-3.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Marble Loaf Cake",
+            "slug": "marble-loaf-cake-dessert",
+            "description": "Made with a light, moist vanilla and chocolate batter, beautifully swirled together to create a classic marble pattern in every slice. Finished with rich dark chocolate ganache, this loaf cake offers the perfect balance of buttery sweetness and deep cocoa flavor.", 
+            "excerpt": "A soft and fluffy marble loaf cake swirled with rich cocoa flavor and topped with smooth dark chocolate ganache.",
+            "price": "40000",
+            "tags": ["marblecake", "chocolate", "loafcake"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2022/04/marbled-loaf-cake.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2022/04/marbled-loaf-cake.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        },
+        {
+            "name": "Raspberry Sugar Cookies",
+            "slug": "raspberry-sugar-cookies-dessert",
+            "description": "Made with cream cheese for an extra-soft, tender texture and freeze-dried raspberries for a naturally sweet and tangy fruit flavor without artificial coloring or flavoring. Finished with a subtle almond aroma, these cookies offer a refreshing twist on classic sugar cookies and pair perfectly with white or dark chocolate.", 
+            "excerpt": "Soft and creamy raspberry sugar cookies bursting with sweet-tart berry flavor and a delicate hint of cream cheese.",
+            "price": "35000",
+            "tags": ["raspberry", "sugarcookies", "creamcheese"],
+            "thumbnail": "https://sallysbakingaddiction.com/wp-content/uploads/2021/02/chocolate-dipped-raspberry-sugar-cookies.jpg",
+            "images": [
+                "https://sallysbakingaddiction.com/wp-content/uploads/2021/02/chocolate-dipped-raspberry-sugar-cookies.jpg"
+            ],
+            "createdAt": "2023-12-15T15:32:06.350Z",
+            "updatedAt": "2024-03-18T14:47:12.101Z"
+        }
+
+    ]
+}

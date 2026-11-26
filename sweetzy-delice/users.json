@@ -1,0 +1,16 @@
+{
+    "users": [
+        {
+            "name": "hana",
+            "username": "hana123",
+            "email": "hana@mail.com",
+            "password": "$2b$10$cRwXjf19XT73EUulFy/vsekk0R7J5RVYZG4pNlbqlb6nLzQePwwCa"
+        },
+        {
+            "name": "John",
+            "username": "john",
+            "email": "john@mail.com",
+            "password": "$2b$10$OR3N5q1eFiQNxfV26dtTfeuWE7Dm47bUwsKucGsssZ35daGIpka/."   
+        }
+    ]
+}

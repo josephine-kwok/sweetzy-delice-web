@@ -1,0 +1,17 @@
+
+import errorHandler from "@/server/helpers/errorHandler"
+import User from "@/server/models/User"
+
+
+export async function POST(req: Request){
+    try {
+        const {email, password} = await req.json()
+        const message = await User.login({email, password})
+
+        return Response.json(message, {status: 200})
+    } catch (error: unknown) {
+       const {message, status} = errorHandler(error)
+        
+        return Response.json({message}, {status})
+    }
+}

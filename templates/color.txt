@@ -4,3 +4,6 @@ color palette
 #FFFFFF -> card (white)
 #9A3412 -> text (coklat tua)
 #FED7AA -> accent (oren muda)
+
+create one sentence of excerpt, two sentences description, 
+three tags and price in IDR 
