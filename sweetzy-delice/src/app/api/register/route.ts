@@ -1,7 +1,5 @@
 import errorHandler from "@/server/helpers/errorHandler"
 import User from "@/server/models/User"
-import { ZodError } from "zod"
-
 
 export async function POST(req: Request) {
     try {

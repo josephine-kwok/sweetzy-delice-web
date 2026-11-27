@@ -1,6 +1,7 @@
 'use client'
 
 import { baseUrl } from "@/constant/baseUrl"
+import Link from "next/link"
 import { useRouter } from "next/navigation"
 import { useState } from "react"
 
@@ -48,7 +49,7 @@ export default function LoginPage() {
             <header>
                 <div className="flex flex-row justify-around h-20">
                     <div className="flex flex-row items-center gap-3">
-                        <img src="/sweetzy-delice.png" className="h-15" />
+                        <img src="/sweetzy-delice.png" className="h-15" loading="eager"/>
                         <h2 className="font-bold text-2xl">Log In</h2>
                     </div>
                     <div className="flex flex-row items-center">
@@ -116,7 +117,7 @@ export default function LoginPage() {
                             </div>
                             <div className="mt-5">
                                 <h3 className="text-center text-xs">
-                                    New to Shopzy? Register here
+                                    New to Swwetzy Delice? <Link href={"/register"}>Register here</Link> 
                                 </h3>
                             </div>
                         </form>

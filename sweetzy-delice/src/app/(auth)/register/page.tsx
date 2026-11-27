@@ -1,5 +1,6 @@
 import { baseUrl } from "@/constant/baseUrl";
 import Image from "next/image";
+import Link from "next/link";
 import { redirect } from "next/navigation";
 
 
@@ -105,7 +106,7 @@ export default function RegisterPage() {
                             </div>
                             <div className="mt-5">
                                 <h3 className="text-center text-xs">
-                                    New to Shopzy? Register here
+                                    Already have an account? <Link href={"/login"}>Login here</Link>
                                 </h3>
                             </div>
                         </form>
