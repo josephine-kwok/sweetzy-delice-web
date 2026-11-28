@@ -12,3 +12,8 @@ export interface IProduct {
     thumbnail: string
     images: string[]
 }
+
+export interface IWishlist {
+    userId: ObjectId 
+    productId: ObjectId 
+}
