@@ -10,7 +10,7 @@ interface IProps {
 async function ProductDetailContent({ params }: IProps) {
     const { productSlug } = await params
 
-    const resp = await fetch(`http://localhost:3000/api/products/${productSlug}`)
+    const resp = await fetch(`${process.env.NEXT_PUBLIC_BASE_URL}/api/products/${productSlug}`)
     const product: IProduct = await resp.json()
 
     return (

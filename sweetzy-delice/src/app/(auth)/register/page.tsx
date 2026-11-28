@@ -14,7 +14,7 @@ export default function RegisterPage() {
         const email = formData.get("email")
         const password = formData.get("password")
 
-        const resp = await fetch(`http://localhost:3000/api/register`, {
+        const resp = await fetch(`${process.env.NEXT_PUBLIC_BASE_URL}/api/register`, {
             method: "POST",
             headers: {
                 "Content-type": "application/json"
