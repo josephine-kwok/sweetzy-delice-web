@@ -1,6 +1,5 @@
 import { ObjectId } from "mongodb"
 
-
 export interface IProduct {
     _id: ObjectId | string
     name: string

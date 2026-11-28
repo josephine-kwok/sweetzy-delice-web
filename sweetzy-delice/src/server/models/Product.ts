@@ -1,7 +1,5 @@
 import { IProduct } from "@/types/product.type";
 import { getDb } from "../config/mongodb";
-import { ObjectId } from "mongodb";
-
 
 
 export default class Product {

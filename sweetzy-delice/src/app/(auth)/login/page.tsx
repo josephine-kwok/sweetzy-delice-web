@@ -1,9 +1,10 @@
 'use client'
 
-import { baseUrl } from "@/constant/baseUrl"
+import Footer from "@/components/Footer"
 import Link from "next/link"
 import { useRouter } from "next/navigation"
 import { useState } from "react"
+import { Mail, LockKeyhole, CakeSlice } from "lucide-react"
 
 interface IInput {
     email: string
@@ -11,138 +12,192 @@ interface IInput {
 }
 
 export default function LoginPage() {
-    const [input, setInput] = useState<IInput>({email: "", password: ""})
+    const [input, setInput] = useState<IInput>({
+        email: "",
+        password: ""
+    })
     const [error, setError] = useState<string>("")
+    const [loading, setLoading] = useState(false)
+
     const router = useRouter()
 
     const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-        const {name, value} = e.target
+        const { name, value } = e.target
 
         setInput({
             ...input,
             [name]: value
         })
     }
-    
+
     const handleLogin = async (e: React.FormEvent<HTMLFormElement>) => {
         e.preventDefault()
-        const resp = await fetch(`${baseUrl}/api/login`, {
-            method: "POST",
-            headers: {
-                "Content-type": "application/json"
-            },
-            body: JSON.stringify(input)
-        })
 
-        const data = await resp.json()
+        try {
+            setLoading(true)
+            setError("")
 
-        if(!resp.ok){
-            setError(data.message)
-            return
+            const resp = await fetch(`http://localhost:3000/api/login`, {
+                method: "POST",
+                headers: {
+                    "Content-type": "application/json"
+                },
+                body: JSON.stringify(input)
+            })
+
+            const data = await resp.json()
+
+            if (!resp.ok) {
+                setError(data.message || "Unable to login")
+                return
+            }
+
+            router.push("/")
+            router.refresh()
+
+        } catch (error) {
+            setError("Something went wrong. Please try again.")
+        } finally {
+            setLoading(false)
         }
-        
-        router.push("/")
     }
 
     return (
-        <div className="flex flex-col min-h-screen">
-            <header>
-                <div className="flex flex-row justify-around h-20">
-                    <div className="flex flex-row items-center gap-3">
-                        <img src="/sweetzy-delice.png" className="h-15" loading="eager"/>
-                        <h2 className="font-bold text-2xl">Log In</h2>
-                    </div>
-                    <div className="flex flex-row items-center">
-                        <h2 className="font-bold text-s">Need Help?</h2>
-                    </div>
+        <div className="min-h-screen flex flex-col bg-[#FFF7ED]">
+
+            {/* Header */}
+            <header className="border-b border-[#F3D5B5]">
+                <div className="max-w-7xl mx-auto px-6 md:px-12 h-20 flex items-center justify-between">
+                    <Link href="/" className="flex items-center gap-2">
+                        <CakeSlice size={30} className="text-[#C2410C]" />
+                        <span className="text-2xl font-bold text-[#78350F]">
+                            Sweetzy Délice
+                        </span>
+                    </Link>
+
+                    <Link
+                        href="/"
+                        className="text-sm font-semibold text-[#92400E] hover:text-[#C2410C]"
+                    >
+                        Need Help?
+                    </Link>
                 </div>
             </header>
-            <main className="flex-1 flex">
-                <div className="flex flex-row flex-1 min-h-[65vh] justify-center items-center gap-40">
-                    <div>
-                        <img src="/sweetzy-delice.png" className="h-35 w-auto" alt="shopzy logo" />
-                    </div>
-                    <div>
-                        <form className="bg-white shadow-md rounded-lg px-8 pt-6 pb-8 w-full h-[60vh] max-w-md flex flex-col gap-5" onSubmit={handleLogin}>
-                            <div className="flex flex-col justify-center h-[8vh] mb-4">
-                                <h2 className="text-xl">Log In</h2>
+
+            {/* Main */}
+            <main className="flex-1 flex items-center justify-center px-6 py-12">
+                <div className="max-w-6xl w-full grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+
+                    {/* Left Section */}
+                    <section className="flex flex-col items-center text-center md:text-left md:items-start">
+                        <div className="mt-8 w-full max-w-md">
+                            <img
+                                src="/sweetzy-delice.png"
+                                alt="Sweetzy Délice"
+                                className="w-full max-h-64 object-contain"
+                            />
+                        </div>
+                    </section>
+
+                    {/* Login Form */}
+                    <section className="w-full max-w-md mx-auto">
+                        <form
+                            onSubmit={handleLogin}
+                            className="bg-white rounded-3xl shadow-lg border border-[#F3D5B5] p-8 md:p-10 flex flex-col gap-6"
+                        >
+                            <div className="text-center mb-2">
+                                <h2 className="text-3xl font-bold text-[#78350F]">
+                                    Log In
+                                </h2>
+
+                                <p className="text-sm text-[#A16245] mt-2">
+                                    Sign in to your account
+                                </p>
                             </div>
-                            {error && <p className="text-red-400">{error}</p>}
-                            <div className="flex flex-col gap-8">
-                                <input
-                                    className="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
-                                    name="email"
-                                    type="text"
-                                    placeholder="Email"
-                                    value={input.email}
-                                    onChange={handleChange}
-                                />
-                                <input
-                                    className="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 mb-3 leading-tight focus:outline-none focus:shadow-outline"
-                                    name="password"
-                                    type="password"
-                                    placeholder="Password"
-                                    value={input.password}
-                                    onChange={handleChange}
-                                />
+
+                            {error && ( <p className="bg-red-50 text-red-500 text-sm p-3 rounded-lg">{error}</p>)}
+
+                            {/* Email */}
+                            <div className="flex flex-col gap-2">
+                                <label className="text-sm font-semibold text-[#78350F]">
+                                    Email Address
+                                </label>
+
+                                <div className="flex items-center border border-[#E8CDB8] rounded-xl px-4 focus-within:border-[#C2410C] transition">
+                                    <Mail size={20} className="text-[#A16245]" />
+
+                                    <input
+                                        name="email"
+                                        type="email"
+                                        placeholder="Enter your email"
+                                        value={input.email}
+                                        onChange={handleChange}
+                                        required
+                                        className="w-full p-4 outline-none text-sm text-[#78350F] bg-transparent"
+                                    />
+                                </div>
                             </div>
-                            <div className="flex items-center justify-between mt-4">
-                                <button
-                                    className="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline w-full"
-                                    type="submit"
+
+                            {/* Password */}
+                            <div className="flex flex-col gap-2">
+                                <label className="text-sm font-semibold text-[#78350F]">
+                                    Password
+                                </label>
+
+                                <div className="flex items-center border border-[#E8CDB8] rounded-xl px-4 focus-within:border-[#C2410C] transition">
+                                    <LockKeyhole size={20} className="text-[#A16245]" />
+
+                                    <input
+                                        name="password"
+                                        type="password"
+                                        placeholder="Enter your password"
+                                        value={input.password}
+                                        onChange={handleChange}
+                                        required
+                                        className="w-full p-4 outline-none text-sm text-[#78350F] bg-transparent"
+                                    />
+                                </div>
+                            </div>
+
+                            {/* Login Button */}
+                            <button
+                                type="submit"
+                                disabled={loading}
+                                className="bg-[#FAA2A2] hover:bg-[#F58B8B] disabled:opacity-60 text-white font-bold py-4 rounded-full transition shadow-sm"
+                            >
+                                {loading ? "Signing In..." : "Sign In"}
+                            </button>
+
+                            {/* Divider */}
+                            <div className="flex items-center gap-4">
+                                <div className="flex-1 border-t border-[#E8CDB8]" />
+                                <span className="text-sm text-[#A16245]">OR</span>
+                                <div className="flex-1 border-t border-[#E8CDB8]" />
+                            </div>
+
+                            {/* Register */}
+                            <p className="text-center text-sm text-[#78350F]">
+                                New to Sweetzy Délice?{" "}
+                                <Link
+                                    href="/register"
+                                    className="font-bold text-[#C2410C] hover:underline"
                                 >
-                                    Sign In
-                                </button>
-                            </div>
-                            <div className="flex items-center my-2">
-                                <div className="flex-grow border-t border-[#89573A]" />
-                                <span className="mx-4 flex-shrink text-m font-medium text-[#89573A]">
-                                    OR
-                                </span>
-                                <div className="flex-grow border-t border-[#89573A]" />
-                            </div>
-                            <div className="flex flex-row gap-3">
-                                <button className="border-1 w-1/2 h-10 hover:bg-yellow-400">
-                                    Google
-                                </button>
-                                <button className="border-1 w-1/2 h-10 hover:bg-yellow-400">
-                                    Facebook
-                                </button>
-                            </div>
-                            <div className="mt-5">
-                                <h3 className="text-center text-xs">
-                                    By logging in, you agree to Sweetzy Delice Terms of Service &amp;
-                                    Privacy Policy
-                                </h3>
-                            </div>
-                            <div className="mt-5">
-                                <h3 className="text-center text-xs">
-                                    New to Swwetzy Delice? <Link href={"/register"}>Register here</Link> 
-                                </h3>
-                            </div>
+                                    Register here
+                                </Link>
+                            </p>
+
+                            {/* Terms */}
+                            <p className="text-center text-xs text-[#A16245] leading-5">
+                                By logging in, you agree to Sweetzy Délice
+                                Terms of Service & Privacy Policy.
+                            </p>
                         </form>
-                    </div>
+                    </section>
                 </div>
             </main>
-            <footer>
-                <div className="grid grid-cols-3 bg-yellow-400 justify-items-center h-40">
-                    <section className="flex flex-col gap-1 mt-4">
-                        <h3 className="font-bold">About Shopzy</h3>
-                        <p>About Us</p>
-                    </section>
-                    <section className="flex flex-col gap-1 mt-4">
-                        <h3 className="font-bold">Shopping</h3>
-                        <p>Shipping Information</p>
-                        <p>Returns &amp; Refunds</p>
-                    </section>
-                    <section className="flex flex-col gap-1 mt-4">
-                        <h3 className="font-bold">Follow Us</h3>
-                        <p>Instagram</p>
-                        <p>Facebook</p>
-                    </section>
-                </div>
-            </footer>
-        </div>
 
+            {/* footer */}
+            <Footer />
+        </div>
     )
 }

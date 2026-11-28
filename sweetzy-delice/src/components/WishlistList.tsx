@@ -3,20 +3,18 @@
 import { IProduct } from "@/types/product.type"
 import { useEffect, useState } from "react"
 import ProductCard from "./ProductCard"
+import Loading from "./Loading"
+
+
 
 export default function WishlistList() {
     const [data, setData] = useState<IProduct[]>([])
     const [loading, setLoading] = useState(true)
-    console.log(data);
-
 
     useEffect(() => {
         async function fetchWishList() {
             try {
-                const resp = await fetch("/api/wishlist", {
-                    credentials: "same-origin"
-
-                })
+                const resp = await fetch("/api/wishlist")
 
                 if (!resp.ok) {
                     return <p>Failed to load wishlist</p>
@@ -35,15 +33,15 @@ export default function WishlistList() {
     }, [])
 
     if (loading) {
-        return <p>Loading wishlist...</p>
+        return <Loading />
     }
 
     if (data.length === 0) {
-        return <p>Your wishlist is empty.</p>
+        return <p className="text-[#78350F] font-bold">Your wishlist is empty</p>
     }
 
     return (
-        <div className="grid grid-cols-3 gap-5">
+        <div className="grid grid-cols-5 gap-8">
             {data.map((product) => (
                 <ProductCard
                     key={product._id.toString()}

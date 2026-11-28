@@ -1,3 +1,5 @@
+import Footer from "@/components/Footer"
+import Loading from "@/components/Loading"
 import Navbar from "@/components/Navbar"
 import { cookies } from "next/headers"
 import { redirect } from "next/navigation"
@@ -20,11 +22,12 @@ export default async function MainLayout(props: IProps) {
     return (
         <>
             <Navbar />
-            <Suspense fallback={<p>loading...</p>}>
+            <Suspense fallback={<Loading/>}>
                 <MainContent  >
                     {props.children}
                 </MainContent>
             </Suspense>
+            <Footer />
         </>
     )
 }

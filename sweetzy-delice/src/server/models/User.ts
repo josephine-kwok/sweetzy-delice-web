@@ -4,7 +4,7 @@ import { getDb } from "../config/mongodb"
 import { hashPassword } from "../helpers/bcrypt"
 import z from 'zod'
 import { IUser, IUserLogin } from "@/types/user.type"
-import { BadRequestError, CustomError, UnauthorizedError } from "../helpers/CustomError"
+import { BadRequestError, UnauthorizedError } from "../helpers/CustomError"
 import { compareSync } from "bcryptjs"
 import { signToken } from "../helpers/jwt"
 import { cookies } from "next/headers"

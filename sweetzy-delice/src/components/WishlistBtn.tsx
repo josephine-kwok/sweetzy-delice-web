@@ -1,10 +1,8 @@
 "use client"
 
 import { useEffect, useState } from "react"
-import { Heart } from "lucide-react";
-import Product from "@/server/models/Product";
-import { IProduct } from "@/types/product.type";
-
+import { Heart } from "lucide-react"
+import { IProduct } from "@/types/product.type"
 
 interface IProps {
     productId: string
@@ -18,25 +16,33 @@ export default function WishlistButton({ productId, remove }: IProps) {
     useEffect(() => {
         async function checkWishlist() {
             try {
-                const resp = await fetch("/api/wishlist")
+                const resp = await fetch("/api/wishlist", {
+                    credentials: "same-origin"
+                })
+
+                if (resp.status === 401) {
+                    setIsWishList(false)
+                    return
+                }
 
                 if (!resp.ok) {
                     throw new Error("Failed to get wishlist")
                 }
 
-                const result:IProduct[] = await resp.json()
+                const result: IProduct[] = await resp.json()
 
                 const exists = result.some(
-                    (product: IProduct) => product._id.toString() === productId
+                    (product) =>
+                        product._id.toString() === productId
                 )
 
                 setIsWishList(exists)
 
             } catch (error) {
-                console.log(error);
-
+                console.log(error)
             }
         }
+
         checkWishlist()
     }, [productId])
 
@@ -44,19 +50,19 @@ export default function WishlistButton({ productId, remove }: IProps) {
         try {
             setLoading(true)
 
-            const resp = await fetch(`/api/wishlist`, {
+            const resp = await fetch("/api/wishlist", {
                 method: isWishList ? "DELETE" : "POST",
+                credentials: "same-origin",
                 headers: {
-                    "Content-type": "application/json"
+                    "Content-Type": "application/json"
                 },
                 body: JSON.stringify({ productId })
             })
 
             if (!resp.ok) {
-                throw new Error("Failed to add wishlist")
+                throw new Error("Failed to update wishlist")
             }
 
-            // setIsWishList(!isWishList)
             if (isWishList) {
                 setIsWishList(false)
                 remove?.()
@@ -65,7 +71,7 @@ export default function WishlistButton({ productId, remove }: IProps) {
             }
 
         } catch (error) {
-            console.log(error);
+            console.log(error)
 
         } finally {
             setLoading(false)
@@ -76,10 +82,12 @@ export default function WishlistButton({ productId, remove }: IProps) {
         <button
             onClick={handleWishlist}
             disabled={loading}
+            className="disabled:opacity-50"
         >
             <Heart
-                fill={isWishList ? "red" : ""}
-                color={isWishList ? "red" : "black"}
+                size={22}
+                fill={isWishList ? "#FAA2A2" : "#FFF7ED"}
+                color="#FAA2A2"
             />
         </button>
     )
