@@ -7,3 +7,14 @@ color palette
 
 create one sentence of excerpt, two sentences description, 
 three tags and price in IDR 
+
+--
+ <button
+        onClick={() => setIsWishlist(!isWishlist)}
+        className="border border-[#89573A] p-4 rounded-full hover:bg-[#FCE6D5] transition"
+    >
+        <Heart
+            size={22}
+            className={isWishlist ? "fill-red-500 text-red-500" : "text-[#89573A]"}
+        />
+</button>
